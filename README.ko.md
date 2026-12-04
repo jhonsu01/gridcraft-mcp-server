@@ -104,7 +104,7 @@
 
 ## 요구 사항
 
-- `gridcraft-cli`가 포함된 **GridCraft**(**0.6.1**으로 검증), [플랫폼](#플랫폼) 참고
+- `gridcraft-cli`가 포함된 **GridCraft**(**0.20.0**으로 검증), [플랫폼](#플랫폼) 참고
 - Node.js ≥ 20 (`.mcpb`로 설치할 때는 Claude Desktop에 포함)
 
 ## 설치
@@ -183,7 +183,7 @@ npm run pack:codex  # Codex / DeepSeek Harness 플러그인 zip
 Docker에서 Linux 테스트(먼저 `gridcraft-<버전>-linux-x86_64.tar.gz`를 풀어 두세요):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/gridcraft-0.6.1-linux-x86_64:/opt/gridcraft:ro" -e GRIDCRAFT_DIR=/opt/gridcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/gridcraft-0.20.0-linux-x86_64:/opt/gridcraft:ro" -e GRIDCRAFT_DIR=/opt/gridcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## 라이선스

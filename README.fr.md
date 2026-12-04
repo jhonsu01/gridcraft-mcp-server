@@ -104,7 +104,7 @@ Les cellules utilisent la notation **A1** (`B2`, `A1:D10`) ; dans les formules, 
 
 ## Prérequis
 
-- **GridCraft** avec `gridcraft-cli` (testé avec **0.6.1**) ; voir [Plateformes](#plateformes)
+- **GridCraft** avec `gridcraft-cli` (testé avec **0.20.0**) ; voir [Plateformes](#plateformes)
 - Node.js ≥ 20 (fourni avec Claude Desktop pour les installations `.mcpb`)
 
 ## Installation
@@ -183,7 +183,7 @@ npm run pack:codex  # zip du plugin Codex / DeepSeek Harness
 Test Linux dans Docker (décompressez d'abord `gridcraft-<version>-linux-x86_64.tar.gz`) :
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/gridcraft-0.6.1-linux-x86_64:/opt/gridcraft:ro" -e GRIDCRAFT_DIR=/opt/gridcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/gridcraft-0.20.0-linux-x86_64:/opt/gridcraft:ro" -e GRIDCRAFT_DIR=/opt/gridcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licence
