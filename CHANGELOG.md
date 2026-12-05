@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.1] - 2026-12-05
+### Fixed
+- `GRIDCRAFT_DIR` naming a folder called like the app (e.g. `D:\Tools\GridCraft`) was taken for the macOS executable and
+  the folder above it was searched, so `gridcraft-cli` was not found. Now that only happens when the folder does not
+  hold the CLI.
+### Added
+- GridCraft is also found in `C:\Program Files\ArtCraft\GridCraft`, where the ArtCraft Launcher installs the Craft apps.
+### Verified
+- Windows 11: unit tests (new install-detection tests fail on 1.0.0) and every end-to-end check pass.
+
 ## [1.0.0] - 2026-10-14
 ### Added
 - First release: 9 tools over GridCraft's headless engine (`gridcraft-cli mcp`) for Windows, macOS and Linux:

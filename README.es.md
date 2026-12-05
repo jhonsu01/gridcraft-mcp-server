@@ -29,7 +29,7 @@ Hermano de [designcraft-mcp-server](https://github.com/jhonsu01/designcraft-mcp-
 
 | SO | Paquete de GridCraft que instalar | Dónde lo encuentra el servidor (sin configurar nada) | Estado |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI o zip portable | `C:\Program Files\GridCraft`, `%LOCALAPPDATA%\Programs\GridCraft`, `PATH` | ✅ Verificado (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI o zip portable | `C:\Program Files\GridCraft`, `C:\Program Files\ArtCraft\GridCraft`, `%LOCALAPPDATA%\Programs\GridCraft`, `PATH` | ✅ Verificado (Windows 11) |
 | **Linux** (x86_64, aarch64, riscv64) | `.deb`, `.rpm` o `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/gridcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verificado (Debian 12, sin interfaz) |
 | **macOS** 11+ (Apple silicon e Intel) | `.dmg` (la app) **más** `gridcraft-cli-<versión>-macos-universal.zip` | `/Applications/GridCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Soportado, aún sin probar en un Mac |
 
